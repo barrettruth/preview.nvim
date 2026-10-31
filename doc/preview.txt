@@ -1,6 +1,6 @@
 *preview.txt* *preview.nvim.txt*      Async document compilation for Neovim
 
-Author:  Barrett Ruth <br@barrettruth.com> License: GPL-3.0
+Author:  Barrett Ruth <br@barrettruth.com> License: ISC
 
 ==============================================================================
 INTRODUCTION                                          *preview* *preview.nvim*
